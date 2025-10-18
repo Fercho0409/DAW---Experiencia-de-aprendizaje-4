@@ -1,0 +1,111 @@
+.wallpaper {
+  position: relative;
+  height: 60vh;
+  width: 100%;
+  background-image: url("../assets/wallpaper-presupuesto.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.wallpaper::after {
+  content: "";
+  height: 60vh;
+  width: 100%;
+  background-color: hsla(0, 0%, 0%, 0.6);
+  position: absolute;
+}
+
+.wallpaper .content-header {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+}
+
+.wallpaper .content-header .content-ingresos .ingresos {
+  background-color: rgb(5, 80, 151);
+  text-align: center;
+  padding: 8px 16px;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+.wallpaper .content-header .content-ingresos .egresos {
+  border: 3px solid rgb(5, 80, 151);
+  background-color: hsla(0, 0%, 100%, 0.15);
+  text-align: center;
+  padding: 8px 16px;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+.wallpaper .content-header .content-ingresos .gastos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.wallpaper .content-header .content-ingresos .gastos .porcentaje-gastos {
+  background-color: hsl(209, 94%, 21%);
+  padding: 0.2rem 0.3rem;
+  border-radius: 0.3rem;
+}
+
+.content .content-formulario {
+  margin: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.content .content-formulario .formulario-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.content .content-formulario .formulario-header .plus-icon {
+  background-color: hsl(0, 0%, 90%);
+  color: hsl(209, 94%, 21%);
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  position: relative;
+}
+
+.content .content-formulario .formulario-header .plus-icon::after {
+  position: absolute;
+  content: "+";
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -55%);
+  font-size: 1.2rem;
+}
+
+.content .content-ingresos-egresos .lista-tarjetas {
+  overflow-y: auto;
+  max-height: 300px;
+  padding: 0.4rem 0.8rem;
+}
+
+@media screen and (min-width: 768px) {
+  .wallpaper .content-header .titulo-presupuesto {
+    width: 75%;
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+}

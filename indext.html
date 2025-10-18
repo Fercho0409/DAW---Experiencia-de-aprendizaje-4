@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Presupuesto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <div class="wallpaper">
+        <header class="content-header">
+            <h1 class="titulo-presupuesto text-center" id="titulo-presupuesto">Presupuesto de </h1>
+            <h2 class="cantidad-presupuesto" id="cantidad-presupuesto">+ 00.00</h2>
+
+            <div class="content-ingresos">
+                <p class="ingresos">
+                    INGRESOS: <span class="ingresos-cantidad" id="ingresos-cantidad">
+                        + 00.00
+                    </span>
+                </p>
+                <p class="egresos">
+                    Egresos: <span class="egresos-cantidad" id="egresos-cantidad">
+                        - 00.00
+                    </span>
+                </p>
+                <p class="gastos">Porcentaje de gastos: <span class="porcentaje-gastos"
+                        id="porcentaje-gastos">12%</span></p>
+            </div>
+    </div>
+
+    <main class="container content my-5">
+
+        <form class="content-formulario">
+
+            <div class="formulario-header">
+                <span class="plus-icon"></span>
+                <h3 class="titulo-formulario m-0">Transacción</h3>
+            </div>
+
+            <div class="formulario-inputs d-flex flex-column gap-3 mb-4">
+
+                <div class="input-group has-validation">
+                    <div id="optinsFormGroup" class="form-floating">
+                        <select class="form-select" id="optinsForm"
+                            aria-label="Seleccione una opción de ingreso y egreso" required>
+                            <option selected>Seleccione una opción</option>
+                            <option value="1">Ingresos</option>
+                            <option value="0">Egresos</option>
+                        </select>
+                        <label for="optinsForm">Ingresos | Egresos</label>
+                    </div>
+                    <div id="optionFormMessage" class="invalid-feedback">
+                        Please choose a username.
+                    </div>
+                </div>
+
+                <div class="input-group has-validation">
+                    <div id="descriptionFormGroup" class="form-floating">
+                        <input type="text" class="form-control" placeholder="Descripción" aria-label="Descripción"
+                            aria-describedby="Descripción" id="descriptionForm" required>
+                        <label for="floatingInputGroup2">Descripción</label>
+                    </div>
+                    <div id="descriptionFormMessage" class="invalid-feedback">
+                        Please choose a username.
+                    </div>
+                </div>
+
+                <div class="input-group has-validation">
+                    <div id="amountInputGroup" class="form-floating">
+                        <input type="number" class="form-control" placeholder="Monto" aria-label="Monto"
+                            aria-describedby="Monto" id="amountInput">
+                        <label for="floatingInputGroup2">Monto</label>
+                    </div>
+                    <div id="amountInputMessage" class="invalid-feedback">
+                        Please choose a username.
+                    </div>
+                </div>
+
+            </div>
+            <button id="btnForm" type="button" class="btn btn-primary">Agregar</button>
+        </form>
+
+        <div class="content-ingresos-egresos d-flex flex-column justify-center align-items-center gap-3 w-sm-100">
+
+            <!-- <div class="opciones">
+                <button id="ingresos" type="button" class="btn btn-primary">Ingresos</button>
+                <button id="egresos" type="button" class="btn btn-secondary">Egresos</button>
+            </div> -->
+
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    <p class="nav-link" href="#" id="ingresos">Ingresos</p>
+                </li>
+                <li class="nav-item">
+                    <p class="nav-link" href="#" id="egresos">Egresos</p>
+                </li>
+            </ul>
+
+            <div id="listCards" class="lista-tarjetas w-100 d-grid gap-3">
+
+                <!-- <div class="tarjeta d-flex align-items-center justify-content-between border p-3 rounded">
+                    <h4 class="tarjeta-titulo m-0">Salario 1</h4>
+                    <p class="tarjeta-monto m-0">+ 400.00</p>
+                </div> -->
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/validate.js/0.13.1/validate.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script type="module" src="./js/index.js"></script>
+</body>
+
+</html>
